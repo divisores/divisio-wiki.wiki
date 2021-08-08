@@ -10,28 +10,70 @@
 
 ## References
 -  Common styled file
-```javascript
-// root
-export const Container = styled.div`
-  width: 100%;
-  height: 100%;
-  display: flex
-`
 
-export const Title = styled.span`
-  font-weight: bold;
-`
-```
+   ```javascript
+   // root
+   export const Container = styled.div`
+     width: 100%;
+     height: 100%;
+     display: flex
+   `
 
-  usage:
-  ```typescript
-  import * as S from './styles'
+   export const Title = styled.span`
+     font-weight: bold;
+    `
+   ```
 
-  const FooBar = () => {
-    return (
-      <S.Container>
-        <S.Title>Foo bar<S.Title>
-      </S.Container>
-    )
-  }
-  ```
+   usage:
+   ```typescript
+   import * as S from './styles'
+
+   const FooBar = () => {
+     return (
+       <S.Container>
+         <S.Title>Foo bar<S.Title>
+       </S.Container>
+     )
+   }
+   ```
+
+
+- Use PascalCase for component's names
+
+    ```js
+    // bad
+    const container = styled.div`
+      // css goes here
+    `
+
+    // good
+    const Container = styled.div`
+      // css goes here
+    `
+    ```
+
+- Do not use Styled prefix in component's names
+  - However, there are cases that you will be importing other components, and if you can't alias the import, it's ok to use Styled prefix
+
+    ```js
+    // bad
+    import { Button } from '@/style-guide'
+
+    const StyledButton = styled(Button)`
+      // css goes here
+     `
+
+    // good
+    import { Button as ButtonComponent } from '@/style-guide'
+
+    const Button = styled(ButtonComponent)`
+      // css goes here
+    `
+
+    // good, when you can't alias the import
+    import CalculatorStructure from '@/components/CalculatorStructure'
+
+    const StyledCalculatorStructure = styled(CalculatorStructure)`
+      // css goes here
+    `
+    ```
