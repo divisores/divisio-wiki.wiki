@@ -1,5 +1,3 @@
-## Table of Contents
-
 ## Basic Rules
 
   - Always use JSX syntax.
