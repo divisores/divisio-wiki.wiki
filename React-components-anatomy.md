@@ -1,4 +1,5 @@
 ## Rules
+- Must follow [React conventions]
 - All files must be written in Typescript with `tsx` extension
 - All files must be formatted using [eslint & prettier rules]
 - Styling must use `styled-components` following the [Components styling] standard
