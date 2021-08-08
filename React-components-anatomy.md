@@ -2,7 +2,7 @@
 - All files must be written in Typescript with `tsx` extension
 - All files must be formatted using [eslint & prettier rules]
 - Styling must use `styled-components` following the [Components styling] standard
-- Component's file names must be written using `[UpperCamelCase]` (See anatomy below)
+- Component's file names must be written using `[PascalCase]` (See anatomy below)
 
 ## Anatomy
 ```
