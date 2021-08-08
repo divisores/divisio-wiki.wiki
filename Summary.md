@@ -16,7 +16,7 @@ See our [divisio-frontend-next-boilerplate](https://github.com/divisioinc/divisi
 - [Prettier](https://prettier.io/) for code formatter
 - [Plop](https://plopjs.com/) to automatize components creation structure. See more in [Components anatomy](https://github.com/rodrigowpl/react-next-boilerplate#components-structure)
 
-## Standards & Conventions
+## Standarts & Conventions
 - Javacript
 - Typescript
 - React components
