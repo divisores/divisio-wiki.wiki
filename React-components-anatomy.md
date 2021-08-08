@@ -60,5 +60,5 @@ Global reused types which can be:
 - Custom library modules `.d` declarations (i.e `styled.d.ts`, etc)
 
 ## Components patterns
-- Compound Component[https://kentcdodds.com/blog/compound-components-with-react-hooks]
+- [Compound Component](https://kentcdodds.com/blog/compound-components-with-react-hooks)
 
