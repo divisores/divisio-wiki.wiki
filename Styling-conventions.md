@@ -7,6 +7,7 @@
 - Styles must be imported using `S` as aliases to refer to the styles file
 - The **root** wrapper of the component must be called `Container`
 - Prefer to use `css` helper when having more than 1 property at once
+- Use `styled-media-query` to handle responsivity over default css media queries
 
 ## References
 -  Common styled file
@@ -77,3 +78,34 @@
       // css goes here
     `
     ```
+
+- [`styled-media-query`](https://www.npmjs.com/package/styled-media-query) for responsiveness
+  > You need `styled-components` as well
+
+  ```js
+  import media from "styled-media-query"
+
+  // bad
+  const Box = styled.div`
+    background: black;
+
+    @media (min-width: 768px) {
+    /* screen width is greater than 768px (medium) */
+      background: blue;
+    }
+  `
+
+
+  // good
+  import styled from "styled-components"
+  import media from "styled-media-query"
+
+  const Box = styled.div`
+    background: black;
+
+    ${media.greaterThan("medium")`
+      /* screen width is greater than 768px (medium) */
+      background: blue;
+    `}
+  `
+  ```
