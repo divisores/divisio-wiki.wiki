@@ -1,39 +1,18 @@
 ## Table of Contents
 
-  1. [Basic Rules](#basic-rules)
-  1. [Function vs Class vs stateless](#function-vs-class-vs-stateless)
-  1. [Mixins](#mixins)
-  1. [Naming](#naming)
-  1. [Imports](#imports)
-  1. [Declaration](#declaration)
-  1. [Alignment](#alignment)
-  1. [Quotes](#quotes)
-  1. [Spacing](#spacing)
-  1. [Props](#props)
-  1. [Refs](#refs)
-  1. [Parentheses](#parentheses)
-  1. [Tags](#tags)
-  1. [Methods](#methods)
-  1. [`isMounted`](#ismounted)
-  1. [Styled Components](#styled-components)
-  1. [Hooks](#hooks)
-  1. [Context](#context)
-  1. [Ordering](#Ordering)
-  1. [Translation](#translation)
-
 ## Basic Rules
 
   - Always use JSX syntax.
   - Do not use `;` at the end of each line.
   - Only include one React component per file.
     - However, multiple [Stateless, or Pure, Components](https://facebook.github.io/react/docs/reusable-components.html#stateless-functions) are allowed per file.
-  - Always name **everything** in english as a pattern.
+  - Always name **everything** in English as a pattern.
 
 **[⬆ back to top](#table-of-contents)**
 
 ## Function vs Class vs stateless
 
-  - If you have internal state, prefer `useState` over `class extends React.Component` with `state`.
+  - If you have an internal state, prefer `useState` over `class extends React.Component` with `state`.
 
     ```js
     // bad
