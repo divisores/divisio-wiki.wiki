@@ -1,5 +1,7 @@
 # Divisio style-guide wiki
 
+> It may contain NextJS specific configurations
+
 ## Frontend toolset
 - Language: [TypeScript](https://www.typescriptlang.org/)
 - Library: [ReactJS](https://reactjs.org/docs/getting-started.html)
