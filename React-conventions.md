@@ -1,3 +1,14 @@
+## Table of contents
+- [Basic Rules](#basic-rules)
+- [Function vs Class vs stateless](#function-vs-class-vs-stateless)
+- [Naming](#naming)
+- [Declaration](#declaration)
+- [Props](#props)
+- [Refs](#refs)
+- [Methods](#methods)
+- [Hooks](#hooks)
+- [Context](#context)
+
 ## Basic Rules
 
   - Always use JSX syntax.
