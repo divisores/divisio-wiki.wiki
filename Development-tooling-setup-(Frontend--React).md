@@ -1,3 +1,8 @@
+> It may contain NextJS specific configurations
+
+See our boilerplates 
+- [divisio-frontend-next-boilerplate](https://github.com/divisioinc/divisio-frontend-next-boilerplate)
+
 # Linter & Prettier setup
 
 ## Tools
