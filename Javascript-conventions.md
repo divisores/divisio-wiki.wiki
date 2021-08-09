@@ -1,9 +1,5 @@
 *Our mostly reasonable approach to JavaScript programming*
 
-Other Style Guides
-
-  - [React](react/)
-
 ## Table of Contents
 
   1. [Basic Rules](#basic-rules)
