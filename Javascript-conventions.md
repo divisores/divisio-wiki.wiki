@@ -1,5 +1,3 @@
-# Javacript conventions
-
 *Our mostly reasonable approach to JavaScript programming*
 
 Other Style Guides
