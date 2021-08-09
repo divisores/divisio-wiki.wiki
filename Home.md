@@ -18,7 +18,7 @@ See our boilerplates
 - [Eslint](https://eslint.org/) for code convention
 - [Prettier](https://prettier.io/) for code formatter
 - [EditorConfig](https://translate.google.com.br/?sl=en&tl=pt&op=translate) for code-styling across different IDE's
-- [Plop](https://plopjs.com/) to automatize components creation structure. See more in [Components anatomy](https://github.com/rodrigowpl/react-next-boilerplate#components-structure)
+- [Plop](https://plopjs.com/) to automatize components creation structure. See more in [Components anatomy](https://github.com/divisioinc/divisio-styleguide/wiki/Boilerplate-anatomy#anatomy)
 
 ## Standarts & Conventions
 - [Javacript](https://github.com/divisioinc/divisio-styleguide/wiki/Javascript-conventions)
