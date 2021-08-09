@@ -1,3 +1,5 @@
+# Development tooling setup (React)
+
 > It may contain NextJS specific configurations
 
 See our boilerplates 
