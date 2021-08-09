@@ -34,7 +34,7 @@ All global components of the app.
   - The goal is to keep your **pages** and **templates** small and predictable, breaking the responsibilities into individual components.
   - Think about the **components**like small parts of the app and it must have only one responsibility.
   - To make testing and maintenance easier, prefer to use helpers or hooks for that to isolate the logic and business rules.
-  - All components must contain the same structure as detailed in [Components anatomy](https://github.com/BannerWave-LLC/BW_Forge_Site/tree/release/development#components-anatomy)
+  - All components must contain the same structure as detailed in [Components anatomy](https://github.com/divisioinc/divisio-styleguide/wiki/Boilerplate-anatomy#anatomy)
 
 **`Pro tip`**: You can use `yarn generate [ComponentName]` to create a new component respecting the established pattern :)
 
