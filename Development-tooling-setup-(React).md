@@ -124,6 +124,16 @@ insert_final_newline = true
 "pre-commit": "lint-staged"
 ```
 
+#### .vscode/settings.json (**`Important!`**)
+```json
+{
+  "editor.formatOnSave": false,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true
+  }
+}
+```
+
 # Typescript
 
 ## Required dependencies
