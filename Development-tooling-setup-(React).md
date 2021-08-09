@@ -28,7 +28,7 @@ yarn add -D eslint eslint-config-prettier eslint-plugin-prettier eslint-plugin-r
 
 ## Setup references
 
-**.eslintrc.json**
+#### .eslintrc.json
 ```json
 {
   "env": {
@@ -78,7 +78,7 @@ yarn add -D eslint eslint-config-prettier eslint-plugin-prettier eslint-plugin-r
 }
 ```
 
-**.prettierrc**
+#### .prettierrc
 ```json
 {
   "trailingComma": "none",
@@ -88,14 +88,14 @@ yarn add -D eslint eslint-config-prettier eslint-plugin-prettier eslint-plugin-r
 
 ```
 
-**.eslintignore**
+#### .eslintignore
 ```json
 !.storybook
 !.jest
 // or whatever you want
 ```
 
-**.lintstagedrc.json**
+#### .lintstagedrc.json
 ```json
 {
   "src/**/*": [
@@ -105,7 +105,7 @@ yarn add -D eslint eslint-config-prettier eslint-plugin-prettier eslint-plugin-r
 }
 ```
 
-**.editorconfig**
+#### .editorconfig
 ```json
 root = true
 
@@ -118,7 +118,7 @@ trim_trailing_whitespace = true
 insert_final_newline = true
 ```
 
-**package.json scripts**
+#### package.json scripts
 ```json
 "lint": "eslint src/** --max-warnings=0",
 "pre-commit": "lint-staged"
@@ -144,7 +144,7 @@ Or `yarn add -D @babel/preset-typescript typescript`
 
 ## Setup reference
 
-**tsconfig.json**
+#### tsconfig.json
 ```json
 {
   "compilerOptions": {
@@ -178,7 +178,7 @@ Or `yarn add -D @babel/preset-typescript typescript`
 }
 ```
 
-**next-env.d.ts** (NextJS only)
+#### next-env.d.ts (NextJS only)
 ```ts
 /// <reference types="next" />
 /// <reference types="next/types/global" />
@@ -195,7 +195,7 @@ Or `yarn add -D @babel/preset-typescript typescript`
 
 ## Setup references
 
-**package.json scripts**
+#### package.json scripts
 ```json
 "test": "jest --passWithNoTests",
 "test:watch": "yarn test --watch",
@@ -207,7 +207,7 @@ import '@testing-library/jest-dom'
 import 'jest-styled-components'
 ```
 
-**jest.config.js**
+#### jest.config.js
 ```js
 module.exports = {
   testEnvironment: 'jsdom',
@@ -233,7 +233,7 @@ Prod: `yarn add styled-components`
 
 ## Setup references
 
-**styled-components.d.ts**
+#### styled-components.d.ts
 ```ts
 import theme from 'styles/theme'
 
@@ -244,7 +244,7 @@ declare module 'styled-components' {
 }
 ```
 
-**.babelrc** (Contain NextJS specific configurations)
+#### .babelrc (Contain NextJS specific configurations)
 ```json
 {
   "presets": ["next/babel", "@babel/preset-typescript"],
@@ -273,7 +273,7 @@ declare module 'styled-components' {
 }
 ```
 
-**pages/_document.tsx** (NextJS only)
+#### pages/_document.tsx (NextJS only)
 ```ts
 import Document, {
   DocumentContext,
