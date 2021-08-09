@@ -11,7 +11,8 @@
 - Units testing: [Jest](https://jestjs.io/docs/en/getting-started)
 - Components explorer: [Storybook](https://storybook.js.org/)
 
-See our [divisio-frontend-next-boilerplate](https://github.com/divisioinc/divisio-frontend-next-boilerplate)
+See our boilerplates 
+- [divisio-frontend-next-boilerplate](https://github.com/divisioinc/divisio-frontend-next-boilerplate)
 
 ## Boilerplate
 - [Eslint](https://eslint.org/) for code convention
