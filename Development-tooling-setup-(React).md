@@ -1,9 +1,6 @@
 
 > It may contain NextJS specific configurations
 
-See our boilerplates 
-- [divisio-frontend-next-boilerplate](https://github.com/divisioinc/divisio-frontend-next-boilerplate)
-
 # Linter & Prettier setup
 
 ## Tools
@@ -319,3 +316,21 @@ export default class MyDocument extends Document {
   }
 }
 ```
+
+# VSCode plugins
+
+## Linter
+- `JavaScript and TypeScript Nightly`
+- `ESLint`
+- `Prettier - Code formatter`
+- `EditorConfig for VS Code`
+
+## Daily usage
+- `vscode-icons`
+- `vscode-styled-components`
+- `Dracula Official` (Dracula Theme)
+- `GraphQL for VSCode`
+- `Git Blame`
+
+**See our boilerplates **
+- [divisio-frontend-next-boilerplate](https://github.com/divisioinc/divisio-frontend-next-boilerplate)
