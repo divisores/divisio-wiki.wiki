@@ -20,7 +20,7 @@ See our boilerplates
 - [EditorConfig](https://translate.google.com.br/?sl=en&tl=pt&op=translate) for code-styling across different IDE's
 - [Plop](https://plopjs.com/) to automatize components creation structure. See more in [Components anatomy](https://github.com/divisioinc/divisio-styleguide/wiki/Boilerplate-anatomy#anatomy)
 
-## Standarts & Conventions
+## Standards & Conventions
 - [Javacript](https://github.com/divisioinc/divisio-styleguide/wiki/Javascript-conventions)
 - React components
   - [React](https://github.com/divisioinc/divisio-styleguide/wiki/React-conventions)
