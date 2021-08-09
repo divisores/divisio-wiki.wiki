@@ -212,7 +212,7 @@ module.exports = {
 }
 ```
 
-## StyledComponents
+# StyledComponents
 
 ## Required dependencies
 - `styled-components`
