@@ -21,11 +21,12 @@ See our boilerplates
 - [Plop](https://plopjs.com/) to automatize components creation structure. See more in [Components anatomy](https://github.com/rodrigowpl/react-next-boilerplate#components-structure)
 
 ## Standarts & Conventions
-- Javacript
-- Typescript
+- [Javacript](https://github.com/divisioinc/divisio-styleguide/wiki/Javascript-conventions)
 - React components
-  - Components anatomy
-  - Components styling
-
-## VSCode plugins
-- TBD
+  - [React](https://github.com/divisioinc/divisio-styleguide/wiki/React-conventions)
+  - [Typescript](https://github.com/divisioinc/divisio-styleguide/wiki/React-typescript-conventions)
+  - [Components styling](https://github.com/divisioinc/divisio-styleguide/wiki/React-styling-conventions)
+  - [Components anatomy](https://github.com/divisioinc/divisio-styleguide/wiki/Boilerplate-anatomy#anatomy)
+- Boilerplate
+  - [Development tooling setup](https://github.com/divisioinc/divisio-styleguide/wiki/Development-tooling-setup-(React))
+  - [Boilerplate anatomy](https://github.com/divisioinc/divisio-styleguide/wiki/Boilerplate-anatomy)
