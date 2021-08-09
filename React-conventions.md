@@ -6,8 +6,6 @@
     - However, multiple [Stateless, or Pure, Components](https://facebook.github.io/react/docs/reusable-components.html#stateless-functions) are allowed per file.
   - Always name **everything** in English as a pattern.
 
-**[⬆ back to top](#table-of-contents)**
-
 ## Function vs Class vs stateless
 
   - If you have an internal state, prefer `useState` over `class extends React.Component` with `state`.
