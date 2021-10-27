@@ -95,10 +95,6 @@ How much time your code takes to achieve your staging or production environment?
 - Discord
 - Bloomberg
 
-**React Native's market share**
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8ddf9119-b7b8-4b56-b4bd-71d16ea54630/Untitled.png)
-
 ## Why Styled Components?
 
 **Characteristics & Benefits**
