@@ -49,7 +49,7 @@ How much time your code takes to achieve your staging or production environment?
 
 # Tech Stack FAQ
 
-### Why Typescript?
+## Why Typescript?
 
 **Characteristics:**
 
