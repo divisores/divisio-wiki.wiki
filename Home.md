@@ -1,6 +1,7 @@
 # Divisio style-guide wiki
 
 ## General resources
+- [Github templates](https://github.com/divisioinc/divisio-styleguide/wiki/Github-templates)
 - [Architecture FAQ](https://github.com/divisioinc/divisio-styleguide/wiki/Architecture-FAQ)
 - [Git & Code review](https://github.com/divisioinc/divisio-styleguide/wiki/Git-&-Code-review)
 - [Development cycle](https://github.com/divisioinc/divisio-styleguide/wiki/Development-cycle)
