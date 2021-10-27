@@ -1,6 +1,10 @@
 # Divisio style-guide wiki
 
-## Git conventions 
+## General resources
+- [Architecture FAQ](https://github.com/divisioinc/divisio-styleguide/wiki/Architecture-FAQ)
+- [Git & Code review](https://github.com/divisioinc/divisio-styleguide/wiki/Git-&-Code-review)
+- [Development cycle](https://github.com/divisioinc/divisio-styleguide/wiki/Development-cycle)
+- [Code healthy analysis](https://github.com/divisioinc/divisio-styleguide/wiki/Code-healthy-analysis)
 
 ## Frontend toolset
 - Language: [TypeScript](https://www.typescriptlang.org/)
