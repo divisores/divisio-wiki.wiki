@@ -14,4 +14,3 @@ What's inside it:
 
 Considerations:
 - Se o projeto for brasileiro, pode ser em português
-- No caso de reviewers, caso tenha apenas 1 pessoas, pode usar o próprio assign do Github apenas
