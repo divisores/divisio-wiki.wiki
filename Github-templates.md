@@ -10,9 +10,6 @@ What's inside it:
 - Created new hook `useHook` to handle animation logic
 - Refactored Button component in order support more customizable props
 
-Reviewers
-- @person1, @person2
-
 ---
 
 Considerations:
