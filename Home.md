@@ -28,7 +28,7 @@ See our boilerplates
 - [Plop](https://plopjs.com/) to automatize components creation structure. See more in [Components anatomy](https://github.com/divisioinc/divisio-styleguide/wiki/Boilerplate-anatomy#anatomy)
 
 ## Standards & Conventions
-- [Javacript](https://github.com/divisioinc/divisio-styleguide/wiki/Javascript-conventions)
+- [Javascript](https://github.com/divisioinc/divisio-styleguide/wiki/Javascript-conventions)
 - React components
   - [React](https://github.com/divisioinc/divisio-styleguide/wiki/React-conventions)
   - [Typescript](https://github.com/divisioinc/divisio-styleguide/wiki/React-typescript-conventions)
