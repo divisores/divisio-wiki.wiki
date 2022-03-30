@@ -37,11 +37,11 @@
   - **Distribution method**: App Store Connect
   - **Destination**: Upload
   - **Connect distribution**: Keep everything selected
-  - **Re-sign Zelus**: Automatically manage signing (Make sure to have your certificate properly configured to work properly)
-- If everything goes right > **Review Zelus.ipa content** will appear > Just press `Upload` (This will take a time)
+  - **Re-sign [OrgName]**: Automatically manage signing (Make sure to have your certificate properly configured to work properly)
+- If everything goes right > **Review [bundleName].ipa content** will appear > Just press `Upload` (This will take a time)
 
 **Sending to the `TestFlight`**
-- Go to App Store Connect > My Apps > Zelus > TestFlight tab
+- Go to App Store Connect > My Apps > [bundleName] > TestFlight tab
 - The most recent uploaded build should appear there in the **Processing** state
 - After some minutes > A "exclamation mark" will appear > Click on it > Press **Provide Export Compliance information**
 - Mark **No** -> Press `Start Internal Testing`
@@ -51,29 +51,29 @@
 **Requirements**
 - Make sure to follow all **Start-up instructions** first
 - Have google account to access the [Google developer console](https://developer.android.com/distribute/console?hl=pt-br)
-- Make sure you have access to the `Zelus IO` organization
+- Make sure you have access to the `[OrgName]` organization
 
 **Generating the bundle release (aab file)**
 - Open `android` folder -> Run `./gradlew bundleRelease`
-  - Make sure you have the keystore (`zelus-app.jks`) file on `android/app` folder. Contact the App manager to get that file.
+  - Make sure you have the keystore (`[bundleName].jks`) file on `android/app` folder. Contact the App manager to get that file.
 - After the process complete the `app-release.aab` file will be available on `android.app/build/outputs/bundle/release/` folder
 
 **Publishing on the play store (alfa)**
 - Open [Google developer console](https://developer.android.com/distribute/console?hl=pt-br)
-- Select `Zelus IO` workspace
-- Select `Zelus` app (Make sure to select the correct package name `com.zelus.wallet`)
+- Select `[OrgName]` workspace
+- Select `[OrgName]` app (Make sure to select the correct package name `[bundleName]`)
 - On the left side-bar select `Closed(or Alfa) tests`
-- Select the active test track `Zelus - Internal tests`
+- Select the active test track or create one
 - Press `Create new Release` (the blue button on the right-top)
-- Drag-and-drop ther recent generated `app-release.aab` file on the **App Bundles** area
-- Press `Save` -> `Review Version` -> Press `Start "Zelus App" Launching`(the blue button on the right-bottom)
+- Drag-and-drop the recent generated `app-release.aab` file on the **App Bundles** area
+- Press `Save` -> `Review Version` -> Press `Start "[OrgName] App" Launching`(the blue button on the right-bottom)
 - It's all set -> The new version will be available for the testers soon enough!
   - Remember to setup a testers group if don't have one yet on the **Testers** tab
 
 **Publishing on the play store (Promote to production)**
 - Go to [Google developer console](https://developer.android.com/distribute/console?hl=pt-br)
 - On the left side-bar select `Closed(or Alfa, Beta) tests`
-- Select the active test track `Zelus - Internal tests`
+- Select the active test track
 - On the latest published version (First item on the list) -> Open **Promote lunch** select box -> Select **Production**
 
 
